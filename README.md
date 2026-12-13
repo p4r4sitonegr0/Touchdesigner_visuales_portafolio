@@ -2,7 +2,7 @@
 
 Portafolio de filtros, geometría y generativos en tiempo real hechos en TouchDesigner.
 
-**Ver el sitio:** https://TU-USUARIO.github.io/NOMBRE-DEL-REPO/
+**Ver el sitio:** https://parasitonegr0.github.io/Touchdesigner_visuales_portafolio/
 
 ## Contenido
 
