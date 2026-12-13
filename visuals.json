@@ -1,0 +1,122 @@
+[
+  {
+    "id": "abstract-tunel",
+    "title": "Abstract Tunel",
+    "description": "Túnel abstracto generativo.",
+    "tags": ["generativo", "3D"],
+    "media": "assets/abstract-tunel.mp4",
+    "tox": ""
+  },
+  {
+    "id": "ascii-2",
+    "title": "ASCII 2",
+    "description": "Conversión de video a arte ASCII en tiempo real.",
+    "tags": ["filtro", "ascii"],
+    "media": "assets/ascii-2.mp4",
+    "tox": ""
+  },
+  {
+    "id": "ascii-interactivo",
+    "title": "ASCII Interactivo",
+    "description": "Versión interactiva del filtro ASCII.",
+    "tags": ["filtro", "ascii", "interactivo"],
+    "media": "assets/ascii-interactivo.mp4",
+    "tox": ""
+  },
+  {
+    "id": "blobtrack",
+    "title": "Blob Track",
+    "description": "Seguimiento de blobs sobre cámara o video.",
+    "tags": ["tracking", "interactivo"],
+    "media": "assets/blobtrack.mp4",
+    "tox": ""
+  },
+  {
+    "id": "datamosh",
+    "title": "Datamosh",
+    "description": "Efecto datamosh sobre video.",
+    "tags": ["filtro", "glitch"],
+    "media": "assets/datamosh.mp4",
+    "tox": ""
+  },
+  {
+    "id": "distancemap",
+    "title": "Distance Map",
+    "description": "Mapa de distancias con formas generativas.",
+    "tags": ["generativo"],
+    "media": "assets/distancemap.mp4",
+    "tox": ""
+  },
+  {
+    "id": "engraved-lines",
+    "title": "Engraved Lines",
+    "description": "Imagen reinterpretada como líneas grabadas.",
+    "tags": ["filtro", "líneas"],
+    "media": "assets/engraved-lines.mp4",
+    "tox": ""
+  },
+  {
+    "id": "glitch1",
+    "title": "Glitch 1",
+    "description": "Glitch de video en tiempo real.",
+    "tags": ["filtro", "glitch"],
+    "media": "assets/glitch1.mp4",
+    "tox": ""
+  },
+  {
+    "id": "liquid-colors",
+    "title": "Liquid Colors",
+    "description": "Colores líquidos fluidos.",
+    "tags": ["generativo", "color"],
+    "media": "assets/liquid-colors.mp4",
+    "tox": ""
+  },
+  {
+    "id": "map-sops",
+    "title": "Map SOPs",
+    "description": "Geometría mapeada con SOPs.",
+    "tags": ["3D", "geometría"],
+    "media": "assets/map-sops.mp4",
+    "tox": ""
+  },
+  {
+    "id": "pixelate",
+    "title": "Pixelate",
+    "description": "Pixelado configurable sobre video.",
+    "tags": ["filtro"],
+    "media": "assets/pixelate.mp4",
+    "tox": ""
+  },
+  {
+    "id": "point-clouds",
+    "title": "Point Clouds",
+    "description": "Nubes de puntos como geometría.",
+    "tags": ["3D", "geometría"],
+    "media": "assets/point-clouds.mp4",
+    "tox": ""
+  },
+  {
+    "id": "point-noise-pops",
+    "title": "Point Noise Pops",
+    "description": "Puntos con ruido y pulsos.",
+    "tags": ["3D", "generativo"],
+    "media": "assets/point-noise-pops.mp4",
+    "tox": ""
+  },
+  {
+    "id": "slide",
+    "title": "Slide",
+    "description": "Desplazamientos de imagen tipo slide.",
+    "tags": ["filtro"],
+    "media": "assets/slide.mp4",
+    "tox": ""
+  },
+  {
+    "id": "sop-edge",
+    "title": "SOP Edge",
+    "description": "Bordes de geometría con SOPs.",
+    "tags": ["3D", "geometría"],
+    "media": "assets/sop-edge.mp4",
+    "tox": ""
+  }
+]
