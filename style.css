@@ -4,7 +4,7 @@
 body{margin:0;background:var(--bg);color:var(--text);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
 a{color:var(--accent)}
 header{padding:56px 24px 24px;max-width:1200px;margin:0 auto}
-h1{margin:0;font-family:"Ledlight",system-ui,sans-serif;font-weight:400;font-size:clamp(28px,5vw,56px);letter-spacing:.04em}
+h1{margin:0;font-family:"Ledlight",system-ui,sans-serif;font-weight:400;font-size:clamp(28px,5vw,56px);letter-spacing:.04em;color:var(--accent);text-shadow:0 0 18px color-mix(in srgb,var(--accent) 55%,transparent)}
 .sub{color:var(--muted);margin:8px 0 24px}
 #filters{display:flex;flex-wrap:wrap;gap:8px}
 #filters button{background:transparent;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:6px 14px;cursor:pointer;font:inherit;font-size:14px}
@@ -30,3 +30,14 @@ footer{text-align:center;color:var(--muted);padding:32px 24px 56px;font-size:14p
 #lb-content p{color:var(--muted);margin:0}
 #close{position:absolute;top:12px;right:20px;background:none;border:0;color:var(--text);font-size:36px;cursor:pointer}
 @media (prefers-reduced-motion:reduce){.card{transition:none}}
+
+@property --accent{syntax:"<color>";inherits:true;initial-value:#7cf5c8}
+:root{animation:acento 12s linear infinite}
+@keyframes acento{
+  0%,100%{--accent:#7cf5c8}
+  20%{--accent:#7cb8f5}
+  40%{--accent:#b98cf5}
+  60%{--accent:#f57cc0}
+  80%{--accent:#f5d27c}
+}
+@media (prefers-reduced-motion:reduce){:root{animation:none}}
