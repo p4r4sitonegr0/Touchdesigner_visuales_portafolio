@@ -1,4 +1,4 @@
-# Visuales en TouchDesigner
+# Visuales TD
 
 Portafolio de filtros, geometría y generativos en tiempo real hechos en TouchDesigner.
 
