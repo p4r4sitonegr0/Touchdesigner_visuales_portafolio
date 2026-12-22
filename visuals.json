@@ -118,5 +118,17 @@
     "tags": ["3D", "geometría"],
     "media": "assets/sop-edge.mp4",
     "tox": ""
+  },
+  {
+    "id": "Mosaico",
+    "title": "Mosaico",
+    "description": "Retrato construido como un mosaico.",
+    "tags": [
+      "generativo",
+      "mosaico"
+    ],
+    "media": "assets/mosaico.mp4",
+    "tox": ""
   }
 ]
+
